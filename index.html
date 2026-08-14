@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Community — Code. Create. Conquer.</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- ═══════════════════════ PARTICLES CANVAS ═══════════════════════ -->
+    <canvas id="particlesCanvas"></canvas>
+
+    <!-- ═══════════════════════ PRELOADER ═══════════════════════ -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">⚡</div>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+            <p class="loader-text">Loading Tech...</p>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════ CURSOR ═══════════════════════ -->
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+
+    <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">⚡</span>
+                <div class="logo-text">
+                    <span class="logo-title">Tech</span>
+                    <span class="logo-subtitle">Community</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact" class="nav-cta">Join Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════ HERO ═══════════════════════ -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-grid-lines"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    v2.0.0 — Next Gen Community
+                </div>
+                <p class="hero-tagline">🚀 Welcome to the Future</p>
+                <h1 class="hero-title">
+                    <span class="gradient-text">Tech</span>
+                    <br />
+                    <span class="hero-title-outline">Community</span>
+                </h1>
+                <p class="hero-desc">
+                    A place where <span class="highlight">hackers</span>, 
+                    <span class="highlight">creators</span>, and 
+                    <span class="highlight">innovators</span> come together to 
+                    build the future. Join the most elite community of tech enthusiasts.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        Join Now 🎯
+                        <span class="btn-glow"></span>
+                    </a>
+                    <a href="#about" class="btn btn-outline">
+                        <span class="btn-text">Explore</span>
+                        <span class="btn-icon">→</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="1250">0</span><span class="stat-suffix">+</span>
+                        <p>Members</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="85">0</span><span class="stat-suffix">+</span>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="24">0</span><span class="stat-suffix">/7</span>
+                        <p>Active Support</p>
+                    </div>
+                </div>
+                <div class="hero-tech-stack">
+                    <span class="tech-label">Built with</span>
+                    <div class="tech-icons">
+                        <span title="HTML5">🌐</span>
+                        <span title="CSS3">🎨</span>
+                        <span title="JavaScript">⚡</span>
+                        <span title="React">⚛️</span>
+                        <span title="Node.js">🟢</span>
+                        <span title="Python">🐍</span>
+                        <span title="Rust">🦀</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="code-title">haccrrr.js — ~/community</span>
+                    </div>
+                    <div class="code-body">
+                        <pre><code><span class="code-comment">// Haccrrr Community Core 🚀</span>
+
+<span class="code-keyword">import</span> { Community } <span class="code-keyword">from</span> <span class="code-string">'@haccrrr/core'</span>;
+
+<span class="code-keyword">const</span> <span class="code-func">Tech</span> = <span class="code-keyword">new</span> <span class="code-class">Community</span>({
+  name: <span class="code-string">"Tech Community"</span>,
+  version: <span class="code-string">"2.0.0"</span>,
+  members: <span class="code-number">∞</span>,
+});
+
+<span class="code-keyword">const</span> <span class="code-func">buildFuture</span> = <span class="code-keyword">async</span> () => {
+  <span class="code-keyword">const</span> you = <span class="code-keyword">await</span> <span class="code-func">haccrrr</span>.<span class="code-func">join</span>();
+  <span class="code-keyword">return</span> <span class="code-string">`Welcome, ${you}! 🎉`</span>;
+};
+
+<span class="code-func">buildFuture</span>().<span class="code-func">then</span>(<span class="code-func">console</span>.<span class="code-func">log</span>);
+<span class="code-comment">// → "Welcome, Tech Coomunity! 🎉"</span></code></pre>
+                    </div>
+                </div>
+                <div class="floating-cards">
+                    <div class="float-card card-1">💻</div>
+                    <div class="float-card card-2">🔒</div>
+                    <div class="float-card card-3">🤖</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">About Us</span>
+                <h2>What is <span class="gradient-text">Tech Community</span>?</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Tech Community is a vibrant ecosystem of <strong>hackers</strong>, 
+                    <strong>developers</strong>, <strong>designers</strong>, and 
+                    <strong>tech innovators</strong> who believe in the power of collaboration. 
+                    We're not just a community — we're a <span class="gradient-text">movement</span>.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card" data-delay="0">
+                        <div class="about-card-inner">
+                            <div class="about-icon-wrapper">
+                                <span class="about-icon">💡</span>
+                            </div>
+                            <h4>Innovation</h4>
+                            <p>Pushing boundaries with cutting-edge technology and creative solutions.</p>
+                        </div>
+                    </div>
+                    <div class="about-card" data-delay="100">
+                        <div class="about-card-inner">
+                            <div class="about-icon-wrapper">
+                                <span class="about-icon">🤝</span>
+                            </div>
+                            <h4>Collaboration</h4>
+                            <p>Building together, growing together. Teamwork makes the dream work.</p>
+                        </div>
+                    </div>
+                    <div class="about-card" data-delay="200">
+                        <div class="about-card-inner">
+                            <div class="about-icon-wrapper">
+                                <span class="about-icon">🌐</span>
+                            </div>
+                            <h4>Open Source</h4>
+                            <p>Free knowledge for everyone. We believe in accessible technology.</p>
+                        </div>
+                    </div>
+                    <div class="about-card" data-delay="300">
+                        <div class="about-card-inner">
+                            <div class="about-icon-wrapper">
+                                <span class="about-icon">🏆</span>
+                            </div>
+                            <h4>Excellence</h4>
+                            <p>Only the best code ships here. Quality over quantity, always.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats-bar">
+                    <div class="stat-bar-item">
+                        <span class="stat-bar-number">4+</span>
+                        <span class="stat-bar-label">Years Active</span>
+                    </div>
+                    <div class="stat-bar-divider"></div>
+                    <div class="stat-bar-item">
+                        <span class="stat-bar-number">50+</span>
+                        <span class="stat-bar-label">Workshops</span>
+                    </div>
+                    <div class="stat-bar-divider"></div>
+                    <div class="stat-bar-item">
+                        <span class="stat-bar-number">30+</span>
+                        <span class="stat-bar-label">Open Source Repos</span>
+                    </div>
+                    <div class="stat-bar-divider"></div>
+                    <div class="stat-bar-item">
+                        <span class="stat-bar-number">15+</span>
+                        <span class="stat-bar-label">Countries</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ FEATURES ═══════════════════════ -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Features</span>
+                <h2>Why Join <span class="gradient-text">Us</span>?</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-card-bg"></div>
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">📚</span>
+                    </div>
+                    <h3>Learning Resources</h3>
+                    <p>Access exclusive tutorials, courses, and guides curated by industry experts.</p>
+                    <div class="feature-hover-glow"></div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-bg"></div>
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">💻</span>
+                    </div>
+                    <h3>Live Coding Sessions</h3>
+                    <p>Participate in live coding streams, hackathons, and collaborative code reviews.</p>
+                    <div class="feature-hover-glow"></div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-bg"></div>
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">🔒</span>
+                    </div>
+                    <h3>Cyber Security</h3>
+                    <p>Learn ethical hacking, penetration testing, and security best practices.</p>
+                    <div class="feature-hover-glow"></div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-bg"></div>
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">🤖</span>
+                    </div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Dive into artificial intelligence, neural networks, and data science projects.</p>
+                    <div class="feature-hover-glow"></div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-bg"></div>
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">🌍</span>
+                    </div>
+                    <h3>Global Network</h3>
+                    <p>Connect with like-minded people from around the world. Expand your horizons.</p>
+                    <div class="feature-hover-glow"></div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-bg"></div>
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">🎯</span>
+                    </div>
+                    <h3>Career Growth</h3>
+                    <p>Get mentorship, job referrals, portfolio reviews, and career guidance.</p>
+                    <div class="feature-hover-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ SHOWCASE / PROJECTS ═══════════════════════ -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Projects</span>
+                <h2>Community <span class="gradient-text">Showcase</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #6c5ce7, #a29bfe);">
+                            <span class="project-emoji">🛡️</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">Security</span>
+                        <h3>Tech Shield</h3>
+                        <p>Advanced penetration testing framework with AI-powered threat detection.</p>
+                        <div class="project-footer">
+                            <span class="project-stars">⭐ 342</span>
+                            <span class="project-forks">🍴 89</span>
+                            <a href="#" class="project-link">View →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #00cec9, #81ecec);">
+                            <span class="project-emoji">🤖</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag" style="background: rgba(0, 206, 201, 0.15); color: #00cec9;">AI</span>
+                        <h3>Neural Nexus</h3>
+                        <p>Distributed machine learning platform for collaborative model training.</p>
+                        <div class="project-footer">
+                            <span class="project-stars">⭐ 256</span>
+                            <span class="project-forks">🍴 67</span>
+                            <a href="#" class="project-link">View →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #fd79a8, #fab1a0);">
+                            <span class="project-emoji">⚡</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag" style="background: rgba(253, 121, 168, 0.15); color: #fd79a8;">DevOps</span>
+                        <h3>DeployFast</h3>
+                        <p>One-click deployment pipeline with auto-scaling and monitoring.</p>
+                        <div class="project-footer">
+                            <span class="project-stars">⭐ 189</span>
+                            <span class="project-forks">🍴 45</span>
+                            <a href="#" class="project-link">View →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ TIMELINE ═══════════════════════ -->
+    <section id="timeline" class="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Timeline</span>
+                <h2>Our <span class="gradient-text">Journey</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2022</span>
+                        <h3>The Beginning</h3>
+                        <p>Tech Community was founded with just 5 members and a shared vision.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2023</span>
+                        <h3>First 100 Members</h3>
+                        <p>Reached 100 members milestone. Launched first open-source project.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2024</span>
+                        <h3>Global Expansion</h3>
+                        <p>Expanded to 15+ countries. Hosted first international hackathon.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2025</span>
+                        <h3>500+ Members</h3>
+                        <p>Launched AI labs, security division, and mentorship program.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content highlight-item">
+                        <span class="timeline-year">2026</span>
+                        <h3>🚀 The Future</h3>
+                        <p>1,000+ members and growing. Building the next generation of tech leaders.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ TEAM ═══════════════════════ -->
+    <section id="team" class="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Team</span>
+                <h2>Meet the <span class="gradient-text">Founders</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-card-front">
+                        <div class="team-avatar" style="background: linear-gradient(135deg, #6c5ce7, #a29bfe);">
+                            <span>H</span>
+                        </div>
+                        <h3></h3>Tech</h3>
+                        <p class="team-role">Founder & Lead Developer</p>
+                        <div class="team-social">
+                            <a href="#" class="social-link" title="GitHub">🐙</a>
+                            <a href="#" class="social-link" title="Twitter">🐦</a>
+                            <a href="#" class="social-link" title="LinkedIn">💼</a>
+                            <a href="#" class="social-link" title="Discord">💬</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-card-front">
+                        <div class="team-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                            <span>A</span>
+                        </div>
+                        <h3>Alpha</h3>
+                        <p class="team-role">Co-Founder & Backend Dev</p>
+                        <div class="team-social">
+                            <a href="#" class="social-link" title="GitHub">🐙</a>
+                            <a href="#" class="social-link" title="Twitter">🐦</a>
+                            <a href="#" class="social-link" title="LinkedIn">💼</a>
+                            <a href="#" class="social-link" title="Discord">💬</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-card-front">
+                        <div class="team-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                            <span>Z</span>
+                        </div>
+                        <h3>ZeroCool</h3>
+                        <p class="team-role">Security Lead</p>
+                        <div class="team-social">
+                            <a href="#" class="social-link" title="GitHub">🐙</a>
+                            <a href="#" class="social-link" title="Twitter">🐦</a>
+                            <a href="#" class="social-link" title="LinkedIn">💼</a>
+                            <a href="#" class="social-link" title="Discord">💬</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ TESTIMONIALS ═══════════════════════ -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimonials</span>
+                <h2>What Our <span class="gradient-text">Members</span> Say</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Tech Community completely transformed my career. The mentorship and resources here are unmatched!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #6c5ce7, #00cec9);">S</div>
+                        <div class="testimonial-info">
+                            <h4>Sarah Khan</h4>
+                            <span>Full-Stack Developer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The best community for aspiring hackers. I learned more here in 3 months than in 3 years of self-learning."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #fd79a8, #fdcb6e);">R</div>
+                        <div class="testimonial-info">
+                            <h4>Rayan Ali</h4>
+                            <span>Security Researcher</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Joining Tech was the best decision for my career. The projects and collaborations are world-class!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #00cec9, #55efc4);">M</div>
+                        <div class="testimonial-info">
+                            <h4>Maya Chen</h4>
+                            <span>AI/ML Engineer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ PRICING ═══════════════════════ -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Pricing</span>
+                <h2>Choose Your <span class="gradient-text">Plan</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-badge">Free</div>
+                    <h3 class="pricing-title">Starter</h3>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">0</span>
+                    </div>
+                    <p class="pricing-desc">Perfect for getting started</p>
+                    <ul class="pricing-features">
+                        <li>✅ Community Access</li>
+                        <li>✅ Public Resources</li>
+                        <li>✅ Discord Access</li>
+                        <li>❌ Live Sessions</li>
+                        <li>❌ Mentorship</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline pricing-btn">Get Started</a>
+                </div>
+                <div class="pricing-card pricing-popular">
+                    <div class="pricing-badge popular-badge">Most Popular</div>
+                    <h3 class="pricing-title">Pro</h3>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">9</span>
+                        <span class="price-period">/mo</span>
+                    </div>
+                    <p class="pricing-desc">For serious developers</p>
+                    <ul class="pricing-features">
+                        <li>✅ Everything in Starter</li>
+                        <li>✅ Live Coding Sessions</li>
+                        <li>✅ Project Reviews</li>
+                        <li>✅ Mentorship Access</li>
+                        <li>❌ 1-on-1 Coaching</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary pricing-btn">Join Pro 🚀</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-badge">Elite</div>
+                    <h3 class="pricing-title">Enterprise</h3>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">29</span>
+                        <span class="price-period">/mo</span>
+                    </div>
+                    <p class="pricing-desc">For teams & power users</p>
+                    <ul class="pricing-features">
+                        <li>✅ Everything in Pro</li>
+                        <li>✅ 1-on-1 Coaching</li>
+                        <li>✅ Priority Support</li>
+                        <li>✅ Custom Workshops</li>
+                        <li>✅ API Access</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline pricing-btn">Go Elite</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ FAQ ═══════════════════════ -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">FAQ</span>
+                <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is Tech Community?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tech Community is a global network of hackers, developers, and tech innovators who collaborate, learn, and build together. We provide resources, mentorship, and a supportive environment for tech enthusiasts of all levels.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Who can join?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Anyone with a passion for technology! Whether you're a beginner or an expert, there's a place for you here. We welcome developers, security researchers, AI enthusiasts, designers, and anyone eager to learn.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is it free to join?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! Our Starter plan is completely free and gives you access to the community, public resources, and our Discord server. Premium plans are available for those who want additional features like live sessions and mentorship.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What programming languages do you support?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All of them! We have members specializing in JavaScript, Python, Rust, Go, C++, Solidity, and many more. Our community covers everything from web development to blockchain and AI.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How do I get started?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Simply click the "Join Now" button, sign up, and you'll get access to our Discord server, resources, and community events. Introduce yourself and start connecting with fellow members!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ COURSES ═══════════════════════ -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Courses</span>
+                <h2>Learn with <span class="gradient-text">Tech</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-icon">🌐</div>
+                    <span class="course-level">Beginner</span>
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, JavaScript, React — build full-stack web apps from scratch.</p>
+                    <div class="course-meta">
+                        <span>📚 24 Lessons</span>
+                        <span>⏱ 12 Hours</span>
+                    </div>
+                    <a href="#" class="btn btn-outline course-btn">Enroll Free →</a>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🐍</div>
+                    <span class="course-level" style="background: rgba(0,206,201,0.15); color: #00cec9;">Intermediate</span>
+                    <h3>Python Programming</h3>
+                    <p>Master Python from basics to advanced — data structures, OOP, and APIs.</p>
+                    <div class="course-meta">
+                        <span>📚 30 Lessons</span>
+                        <span>⏱ 18 Hours</span>
+                    </div>
+                    <a href="#" class="btn btn-outline course-btn">Enroll Free →</a>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🔒</div>
+                    <span class="course-level" style="background: rgba(253,121,168,0.15); color: #fd79a8;">Advanced</span>
+                    <h3>Cyber Security</h3>
+                    <p>Ethical hacking, penetration testing, network security, and cryptography.</p>
+                    <div class="course-meta">
+                        <span>📚 20 Lessons</span>
+                        <span>⏱ 15 Hours</span>
+                    </div>
+                    <a href="#" class="btn btn-outline course-btn">Enroll Free →</a>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🤖</div>
+                    <span class="course-level" style="background: rgba(253,203,110,0.15); color: #fdcb6e;">Intermediate</span>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Neural networks, TensorFlow, data science, and real-world ML projects.</p>
+                    <div class="course-meta">
+                        <span>📚 28 Lessons</span>
+                        <span>⏱ 20 Hours</span>
+                    </div>
+                    <a href="#" class="btn btn-outline course-btn">Enroll Free →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ GAMING SECTION ═══════════════════════ -->
+    <section id="gaming" class="gaming">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🎮 Gaming Zone</span>
+                <h2>Play <span class="gradient-text">Games</span> Directly</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="gaming-grid">
+                <a href="https://danger-fire-nightmare.lovable.app" target="_blank" class="game-card" style="background: linear-gradient(135deg, rgba(108,92,231,0.2), rgba(108,92,231,0.05));">
+                    <div class="game-emoji">🔥</div>
+                    <h3>Danger Fire Nightmare</h3>
+                    <p>Survive the nightmare in this action-packed fire adventure!</p>
+                    <span class="game-play-btn">▶ Play Now</span>
+                </a>
+                <a href="https://danger-fire-multipla-4gvi.bolt.host" target="_blank" class="game-card" style="background: linear-gradient(135deg, rgba(0,206,201,0.2), rgba(0,206,201,0.05));">
+                    <div class="game-emoji">💥</div>
+                    <h3>Danger Fire Multiplayer</h3>
+                    <p>Challenge your friends in multiplayer fire battle mode!</p>
+                    <span class="game-play-btn">▶ Play Now</span>
+                </a>
+                <a href="https://dread-tide-zeta.vercel.app/" target="_blank" class="game-card" style="background: linear-gradient(135deg, rgba(253,121,168,0.2), rgba(253,121,168,0.05));">
+                    <div class="game-emoji">🌊</div>
+                    <h3>Dread Tide</h3>
+                    <p>Ride the deadly tide in this epic water survival challenge!</p>
+                    <span class="game-play-btn">▶ Play Now</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ CTA BANNER ═══════════════════════ -->
+    <section class="cta-banner">
+        <div class="container cta-content">
+            <h2>Ready to <span class="gradient-text">Join</span> the Revolution?</h2>
+            <p>Be part of something bigger. Code, create, and conquer with Tech Community.</p>
+            <a href="#contact" class="btn btn-primary cta-btn">
+                Join Tech Community Now 🎯
+                <span class="btn-glow"></span>
+            </a>
+        </div>
+        <div class="cta-particles">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Contact</span>
+                <h2>Get In <span class="gradient-text">Touch</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@Tech.community</p>
+                            <a href="mailto:hello@Tech.community" class="contact-action">Send email →</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💬</span>
+                        <div>
+                            <h4>Discord</h4>
+                            <p>discord.gg/Tech</p>
+                            <a href="#" class="contact-action">Join server →</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🐦</span>
+                        <div>
+                            <h4>Twitter / X</h4>
+                            <p>@Tech_community</p>
+                            <a href="#" class="contact-action">Follow →</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <h4>Telegram</h4>
+                            <p>t.me/Tech_community</p>
+                            <a href="#" class="contact-action">Join →</a>
+                        </div>
+                    </div>
+                    <div class="contact-availability">
+                        <span class="availability-dot"></span>
+                        <span>Online — Usually replies within 1 hour</span>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" required />
+                        <input type="email" placeholder="Your Email" required />
+                    </div>
+                    <input type="text" placeholder="Subject" required />
+                    <textarea rows="5" placeholder="Tell us about yourself and why you want to join..." required></textarea>
+                    <div class="form-bottom">
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            Send Message 🚀
+                            <span class="btn-glow"></span>
+                        </button>
+                        <span class="form-note">No spam. Ever. 🔒</span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-icon">⚡</span>
+                    <div>
+                        <h3>Tech Community</h3>
+                        <p class="footer-tagline">Code. Create. Conquer.</p>
+                    </div>
+                </div>
+                <p class="footer-desc">The ultimate community for hackers, creators, and innovators. Join us and build the future.</p>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" />
+                        <button type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-links-col">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#features">Features</a>
+                <a href="#projects">Projects</a>
+                <a href="#team">Team</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-links-col">
+                <h4>Resources</h4>
+                <a href="#">Documentation</a>
+                <a href="#">Blog</a>
+                <a href="#">Tutorials</a>
+                <a href="#">API Reference</a>
+                <a href="#">GitHub</a>
+            </div>
+            <div class="footer-links-col">
+                <h4>Community</h4>
+                <a href="#">Discord</a>
+                <a href="#">Forum</a>
+                <a href="#">Events</a>
+                <a href="#">Hackathons</a>
+                <a href="#">Code of Conduct</a>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Tech Community. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="#" title="GitHub">🐙</a>
+                <a href="#" title="Twitter">🐦</a>
+                <a href="#" title="Discord">💬</a>
+                <a href="#" title="YouTube">▶️</a>
+                <a href="#" title="LinkedIn">💼</a>
+                <a href="#" title="Telegram">📱</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════ BACK TO TOP ═══════════════════════ -->
+    <button id="backToTop" title="Back to Top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
